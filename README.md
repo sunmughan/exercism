@@ -110,3 +110,11 @@ If your system doesn't have a pre-built 5.7 package, [this install log](https://
 ### Windows Subsystem For Linux
 Installation on Windows Subsystem For Linux requires Windows Version 1809 (release due October 2018).
 Tracked at [exercism/exercism#4346](https://github.com/exercism/exercism/issues/4346).
+
+---
+
+## Author
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
